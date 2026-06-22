@@ -11,7 +11,7 @@ dependencies = [
     "django==6.0.3",
     "djangosaml2==1.12.0",
     "mysqlclient==2.2.8",
-    "pydantic-settings==2.13.1",
+    "pydantic-settings==2.14.2",
     "pyopenssl>=26.0.0",
     "pysaml2>=7.5.0",
     "pyyaml>=6.0.2",
